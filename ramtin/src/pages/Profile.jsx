@@ -24,6 +24,14 @@ function Profile() {
           Namber Phone : {user.number}
         </p>
         <Link to={"/"}>
+        <p className="text-slate-300">
+          Namber Phone : {user.number}
+        </p>
+        <Link to={"/"}>
+        <p className="text-slate-300">
+          Namber Phone : {user.number}
+        </p>
+        <Link to={"/"}>
           <button onClick={() => { logout() }} className="w-full bg-red-600 hover:bg-red-500 text-white p-3 rounded-lg">
             Exit
           </button>
