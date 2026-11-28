@@ -20,7 +20,7 @@ function Profile() {
           Email : {user.email}
         </p>
 
-        <p className="text-slate-300">
+        <p >
           Namber Phone : {user.number}
         </p>
         <Link to={"/"}>
